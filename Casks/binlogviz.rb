@@ -1,29 +1,29 @@
 cask "binlogviz" do
-  version "0.46.0"
+  version "0.47.0"
 
   on_macos do
     on_intel do
-      sha256 "914b74e02e69bcfa3dafb1a736b737c77c734f71d5028c4662c492fa1aee947f"
-      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.46.0/binlogviz_0.46.0_darwin_amd64.tar.gz",
+      sha256 "e448bf56df371a4a1bccd75ffee1b65f82fdf2be7bb3be49019fbb50405cfc00"
+      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.47.0/binlogviz_0.47.0_darwin_amd64.tar.gz",
           verified: "github.com/Fanduzi/BinlogVisualizer/"
     end
     on_arm do
-      sha256 "db8b3da4969f83a876507276f6a8bacb79412276f42ef32bebcbc8fb7af4f696"
-      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.46.0/binlogviz_0.46.0_darwin_arm64.tar.gz",
+      sha256 "f45e5b663abd89774625b8d0bfea5d01e0e73d124263cc0b5aa9f146136bdceb"
+      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.47.0/binlogviz_0.47.0_darwin_arm64.tar.gz",
           verified: "github.com/Fanduzi/BinlogVisualizer/"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "a4395699ce08e4bb24ca97237572cb4c511383e0413cf9e2a7c2a5fb37d4934d"
-      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.46.0/binlogviz_0.46.0_linux_amd64.tar.gz",
+      sha256 "fcc61a4c12e273d09213a05d8191a58470eae2f88358cd9fdb1cbf87f77197f7"
+      url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.47.0/binlogviz_0.47.0_linux_amd64.tar.gz",
           verified: "github.com/Fanduzi/BinlogVisualizer/"
     end
     on_arm do
       if Hardware::CPU.is_64_bit?
-        sha256 "6272ac0c46d405ad6a4fdd93fdeeab685655e160a7bb1a9944db1fabd130b5fd"
-        url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.46.0/binlogviz_0.46.0_linux_arm64.tar.gz",
+        sha256 "ca9757b8daf481d73ffe3063d560d9758e9ae79d298fef9cb257d0f9b8acce15"
+        url "https://github.com/Fanduzi/BinlogVisualizer/releases/download/v0.47.0/binlogviz_0.47.0_linux_arm64.tar.gz",
             verified: "github.com/Fanduzi/BinlogVisualizer/"
       end
     end
